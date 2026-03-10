@@ -20,3 +20,10 @@ Linux (Ubuntu)
 
 pip install -r requirements.txt 
 python wykres.py
+
+
+## Example visualization
+
+![Average Salary Chart](wykres.png)
+
+![Salary Difference Chart](wykres_difference.png)
